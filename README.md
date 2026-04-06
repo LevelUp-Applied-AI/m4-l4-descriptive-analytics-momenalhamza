@@ -43,3 +43,19 @@ All plots should be saved to `output/` as PNG files.
 This repository is provided for educational use only. See [LICENSE](LICENSE) for terms.
 
 You may clone and modify this repository for personal learning and practice, and reference code you wrote here in your professional portfolio. Redistribution outside this course is not permitted.
+
+# Student Performance EDA
+
+This project analyzes student academic performance using:
+
+- Distribution analysis
+- Correlation analysis
+- Hypothesis testing
+
+## Key Findings
+- Study hours strongly affect GPA
+- Internship students have higher GPA
+- Department does not significantly affect GPA
+
+## Outputs
+All plots and reports are available in the `output/` folder.
